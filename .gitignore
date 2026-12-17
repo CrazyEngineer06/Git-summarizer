@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.cache/
+next-env.d.ts
+*.tsbuildinfo
+
+# Secrets: never commit these
+.env*
+!.env.example
